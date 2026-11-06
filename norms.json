@@ -14,25 +14,25 @@
   "spec3": {
     "csat": 90,
     "gok": 80,
-    "aht": 700,
+    "aht": 650,
     "revenue": 43000
   },
   "spec4": {
     "csat": 90,
     "gok": 85,
-    "aht": 640,
+    "aht": 600,
     "revenue": 43000
   },
   "lead": {
     "csat": 90,
     "gok": 90,
-    "aht": 500,
+    "aht": 480,
     "revenue": 43000
   },
   "expert": {
     "csat": 90,
     "gok": 91,
-    "aht": 480,
+    "aht": 460,
     "revenue": 43000
   }
 }
